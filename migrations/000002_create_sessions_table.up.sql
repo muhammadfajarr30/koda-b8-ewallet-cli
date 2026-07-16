@@ -1,0 +1,8 @@
+CREATE TABLE "sessions" (
+    "id" BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    "user_id" BIGINT NOT NULL,
+    "expired_at" TIMESTAMP NOT NULL,
+    "created_at" TIMESTAMP DEFAULT NOW(),
+    "token" VARCHAR(32) NOT NULL UNIQUE,
+    FOREIGN KEY ("user_id") REFERENCES "users"("id") ON DELETE CASCADE
+);
