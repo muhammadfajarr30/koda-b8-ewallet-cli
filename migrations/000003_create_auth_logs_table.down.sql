@@ -1,1 +1,1 @@
-DROP TABLE IF EXISTS "auth_logs"
+DROP TABLE IF EXISTS "auth_logs";
