@@ -3,11 +3,12 @@ package models
 import "time"
 
 type User struct {
-	ID         int64
-	FirstName  string
-	LastName   string
-	Email      string
-	Password   string
-	created_at time.Time
-	updated_at time.Time
+	ID        int64
+	FirstName string
+	LastName  string
+	Email     string
+	Phone     string
+	Password  string
+	CreatedAt time.Time
+	UpdatedAt time.Time
 }
